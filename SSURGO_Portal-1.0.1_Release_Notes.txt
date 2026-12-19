@@ -1,0 +1,65 @@
+SSURGO Portal 1.0.0
+Release Notes
+12/18/2026
+
+####################
+
+
+WHAT'S NEW
+__________
+
+
+
+1) Soil Data Viewer
+-------------------
+- GIS ready thematic maps are automatically generated for Soil Data Viewer ratings.
+- New rating completion screen.
+- New advanced tabular and spatial output options.
+
+
+2) SSURGO Downloader
+--------------------
+- New integrated SSURGO Downloader for batch downloading current official USDA SSURGO data from Web Soil Survey.
+- Replaces the need for separate ArcGIS Pro and QGIS SSURGO downloaders.
+- Select soil survey areas by clicking on the map, drawing an area of interest on the map, selecting a state, searching by keyword, or importing a zipped polygon shapefile.
+
+
+3) Raster
+---------
+- Option added to select raster grid size before importing SSURGO data.
+- Options added to generate or regenerate rasters for already populated SQLite SSURGO databases.
+
+
+4) User Interface
+-----------------
+- Improved application workflow designed to guide users through the application.
+- Numerous Section 508 accessibility enhancements.
+- Improved messaging throughout.
+- Incomplete and outdated Help content removed.
+
+
+5) Installation and Startup
+---------------------------
+- Approximately 75% reduction in application package size.
+- SSURGO Portal now requires Python 3.10, providing a consistent supported Python environment.
+- Improved support for computers with multiple versions of Python installed.
+- Simplified initialization with fewer setup steps.
+- A SSURGO Portal desktop shortcut is created automatically.
+- New SSURGO Portal version notification system alerts users when a newer version is available.
+
+
+6)SSURGO Version Control
+------------------------
+- Automatically checks populated SSURGO databases for outdated soil survey data and soil survey areas that are no longer available.
+
+
+
+
+#####################################################################
+Support
+
+For assistance with SSURGO Portal, contact the NRCS Soils Hotline:
+
+Email: SoilsHotline@usda.gov
+Phone: 402-437-5378 or 402-437-5379
+#####################################################################
